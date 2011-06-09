@@ -3,7 +3,8 @@
 ###About
 Simple editor for PHP, HTML, Pascal and C code file with highlighter.
 
-###Fast and Portable:
+###Features
+ - Fast and Portable:
 It is fast and it must work as portable application. all paths can be relation to current directory or current drive, you can use / for current drive and . or .. for current directory.
 
 For example
@@ -12,7 +13,6 @@ For example
  ../html/index.php
  /web/html/index.php
 ```
-###Features
  - Support opening files by passing a command line argument
  - One instance 
  - UTF8 Untils now, i need to write function to detect file encoding
