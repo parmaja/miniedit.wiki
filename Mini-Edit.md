@@ -21,6 +21,13 @@ For example
 ***
 The project derived from my old project LightPHPEdit build with Delphi 7, but i moved to Lazarus to make it work on Linux, still need more hard work to remove/enhance Debug and Execute.
 
+###Download
+Until now there is no binary releases
+you can download the source from github or using git client or svn client
+
+For Subversion (SVN) users
+http://svn.github.com/parmaja/miniedit.git
+
 ###Compile
 
  - FPC 2.4.0 or later
