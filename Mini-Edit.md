@@ -1,9 +1,9 @@
 # Mini Edit:
 
-###About
+### About
 Simple editor for PHP, HTML, Pascal and C code file with highlighter.
 
-###Features
+### Features
  - Fast and Portable:
 It is fast and it must work as portable application. all paths can be relation to current directory or current drive, you can use / for current drive and . or .. for current directory.
 
@@ -28,7 +28,7 @@ you can download the source from github or using git client or svn client
 For Subversion (SVN) users
 http://svn.github.com/parmaja/miniedit.git
 
-###Compile
+### Compile
 
  - FPC 2.4.0 or later
  - Lazarus last update from svn repo
