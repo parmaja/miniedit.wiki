@@ -59,4 +59,4 @@ Example:
 
 @localfile backup file name when save the file, it save to another folder automatically, as backup file, until now i dont check if localfile is newer than editing, i need an idea for it.
 
-@updates: auto change to current date when saving, need to keep the rest line empty
+@updated: auto change to current date when saving, need to keep the rest line empty
