@@ -16,3 +16,6 @@ You can use variables too in the file name, check [miniedit]
 
 If the file started with sl_script_ that mean it come from Firestoarm viewer to edit it externally, miniedit hide and short the temp file into shorter name to make it readable.
 
+Example:
+
+    sl_script_myfile_733f55d2e73b1e80ae564d57d6cdacd1 to myfile_73
