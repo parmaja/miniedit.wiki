@@ -17,6 +17,8 @@ miniedit highlight comments differently if it started with // or /* it is normal
 
 **updated**: add the current date
 
+**revision**: increment number each time you save it, i need smarter idea, should not every time i save increase the number
+
 You can use variables too in the file name, check [miniedit]
 
 ### Temporary file
