@@ -8,7 +8,11 @@ miniedit highlight comments differently if it started with // or /* it is normal
 
 ### Macros
 
-@localfile: mylocalfile
+@localfile: ?defaultpath\MyProject\?filename
+@updated: 2022-02-16
+
+localfile: will save a backup file into defined folder/path, if it same file editing, no extra save happen
+updated: add the current date
 
 You can use variables too in the file name, check [miniedit]
 
