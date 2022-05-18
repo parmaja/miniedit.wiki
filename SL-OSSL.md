@@ -1,14 +1,16 @@
 ### Setup
 
-Download linter into same exe file
+Download [lslint](https://github.com/Makopo/lslint) into same executable file of miniedit, or in path environment 
+
+Also check [issue](https://github.com/Makopo/lslint/issues/102#issuecomment-1089572455)
 
 ### Syntax
 
-miniedit highlight comments differently if it started with // or /* it is normal comments lines, but if you added * after it miniedit considered as documentation lines like //* or /**, it highlight it with documentation color, I use for normal comment more dimm color to tell my eyes ignore it, but documentation is more sharp color to read it.
+miniedit highlight comments differently if it started with // or /* it is normal comments lines, but if you added * after it miniedit considered as documentation lines like //* or /**, it highlight it with documentation color, I use for normal comment more dim color to tell my eyes ignore it, but documentation is more sharp color to read it.
 
 ### Macros
 
-@localfile: ?defaultpath\MyProject\?filename
+@localfile: ?defaultpath\MyProject\?basename
 @updated: 2022-02-16
 
 localfile: will save a backup file into defined folder/path, if it same file editing, no extra save happen
