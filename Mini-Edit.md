@@ -25,18 +25,19 @@ Simple editor for PHP, HTML, Pascal and C code file with highlighter.
 
 #### For compile 
 
-Root
-MainFile
-MainFileName
-MainFileNickName
+* Root:
+* MainFile:
+* MainFileName:
+* MainFileNickName:
 
-OutputName
+* OutputName: 
 
 #### Other
-Home
-EXE
-MiniEdit
-Workspace
+
+* Home:
+* EXE:
+* MiniEdit:
+* Workspace:
 
 ### Macros
 
