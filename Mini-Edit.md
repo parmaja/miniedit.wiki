@@ -1,36 +1,62 @@
 # Mini Edit:
 
-### About
+### Tendency
+
+Each project have tendency, it is the base programming language you are using, PHP is tendency, Pascal, C, Python also, and LSL is too.
+tendency have options too.
+
+### Variables
+
+Because we(I) maintain it as portable application, most paths are relative to default path declared in options, tendency
 Simple editor for PHP, HTML, Pascal and C code file with highlighter.
 
-### Features
- - Fast and Portable:
-It is fast and it must work as portable application. all paths can be relation to current directory or current drive, you can use / for current drive and . or .. for current directory.
+#### Common
 
-For example
+* File: full path to file name
+* FileName: filename without path with extension
+* FileNickName: filename without path without extension
+* FilePath: file path
+
+* DefaultPath: default path in project options or tendency default path or setting, by order
+* MainPath same as DefaultPath
+
+* ProjectFile
+* ProjectPath
+
+#### For compile 
+
+Root
+MainFile
+MainFileName
+MainFileNickName
+
+OutputName
+
+#### Other
+Home
+EXE
+MiniEdit
+Workspace
+
+### Macros
+
+You can put some macro inside file in comment lines, or documentation lines, it use documentation lines only if available in programming syntax, or fallback to comments
+
+Example: 
+
+```LSL
+
+/**
+    @name: FileName.lsl
+    @description:
+
+    @author: 
+    @update: 2022-02-16
+    @revision: 0.1
+    @localfile: ?defaultpath\myproject\?filename
 ```
- ./index.php
- ../html/index.php
- /web/html/index.php
-```
- - Support opening files by passing a command line argument
- - One instance 
- - UTF8 Untils now, i need to write function to detect file encoding
- - Using TSynEdit that come in Lazarus, so it is support all syntax that TSynEdit support it.
 
-***
-The project derived from my old project LightPHPEdit build with Delphi 7, but i moved to Lazarus to make it work on Linux, still need more hard work to remove/enhance Debug and Execute.
+@localfile backup file name when save the file, it save to another folder automatically, as backup file, until now i dont check if localfile is newer than editing, i need an idea for it.
 
-###Download
-Until now there is no binary releases
-you can download the source from github or using git client or svn client
-
-For Subversion (SVN) users
-http://svn.github.com/parmaja/miniedit.git
-
-### Compile
-
- - FPC 2.4.0 or later
- - Lazarus last update from svn repo
- - MiniLib from http://sourceforge.net/projects/minilib
-
+TODO:
+@update: auto change to current date when saving
