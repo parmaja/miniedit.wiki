@@ -10,8 +10,12 @@ miniedit highlight comments differently if it started with // or /* it is normal
 
 ### Macros
 
-@localfile: ?defaultpath\MyProject\?basename
-@updated: 2022-02-16
+```
+    /**
+        @localfile: ?defaultpath\MyProject\?basename
+        @updated: 2022-02-16
+    */
+```
 
 **localfile**: will save a backup file into defined folder/path, if it same file editing, no extra save happen
 
