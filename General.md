@@ -12,6 +12,11 @@ Simple editor for PHP, HTML, Pascal and C code file with highlighter.
 
 #### Common
 
+* Date:  Iso date formatted 
+* DateTime: with time
+* FileDate: iso formatted date by using - for all separators for file names
+* FileDateTime: with time
+
 * File: full path to file name
 * FileName: filename without path with extension
 * FileNickName: filename without path without extension
