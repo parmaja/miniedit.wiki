@@ -1,5 +1,7 @@
 ## Keybinding
 
+Keys in miniEdit is not custom for user you can't change it
+
 * Copy: Ctrl+Insert / Ctrl+C
 * Paste: Ctrl+Insert / Ctrl+V
 * Cut:  Ctrl+Delete / Ctrl+X
