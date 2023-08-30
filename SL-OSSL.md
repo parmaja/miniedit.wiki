@@ -27,6 +27,29 @@ Use it in documentation comment /**
 
 You can use variables too in the file name, check [miniedit]
 
+### Auto Complete
+
+type "llOw" press ctrl+space to complete it to "llOwnerSay"
+
+Also press ctrl+shift+space when cursor over function name, it show in hint the ll function params
+
+### Help
+
+press F1 when cursor over ll function, it open browser at function description
+
+### Template
+
+type "change" press ctrl+space, miniedit will add the whole empty event for you
+
+```lsl
+    changed(integer change)
+    {
+
+    }
+```
+
+Look at lsl.template file
+
 ### Temporary file
 
 If the file started with sl_script_ that mean it come from Firestoarm viewer to edit it externally, miniedit hide and short the temp file into shorter name to make it readable.
