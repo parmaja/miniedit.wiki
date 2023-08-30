@@ -1,8 +1,12 @@
 ### Setup
 
-Download [lslint](https://github.com/Makopo/lslint) into same executable file of miniedit, or in path environment 
+Download [lslint](https://github.com/Makopo/lslint) into same executable file of miniedit, or in path environment, I included it in my releases.
 
 Also check [issue](https://github.com/Makopo/lslint/issues/102#issuecomment-1089572455)
+
+### Linting
+
+press shift+f9 to lint the file, double click on message to go to the line.
 
 ### Syntax
 
