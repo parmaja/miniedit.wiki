@@ -6,16 +6,17 @@ Also check [issue](https://github.com/Makopo/lslint/issues/102#issuecomment-1089
 
 ### Linting
 
-press shift+f9 to lint the file, double click on message to go to the line.
+Press shift+f9 to lint the file, double click on message to go to the line.
 
 ### Syntax
 
-miniedit highlight comments differently, if it started with // or /* it is normal comments lines, but if you added * after it, miniedit considered as documentation lines like //* or /**, it highlight it with documentation color, I use for normal comment more dim color to tell my eyes ignore it, but documentation is more sharp color to read it.
+miniEdit highlights comments differently, if it started with // or /* it is normal comments lines, but if you added * after it, miniedit considered as documentation lines like //* or /**, it highlight it with documentation color, I use for normal comment more dim color to tell my eyes ignore it, but documentation is more sharp color to read it.
 
 ### Macros
 
 Use it in documentation comment /**
-```
+
+```lsl
     /**
         @localfile: ?defaultpath\MyProject\?basename
         @revision: 36
@@ -29,7 +30,8 @@ Use it in documentation comment /**
 
 **revision**: increment number each time you save it
 
-You can use variables too in the file name, check [miniedit]
+You can use variables too in the file name started with ?, check [miniedit] , **please** define where "defaultpath" is in tendency of file
+
 
 ### Auto Complete
 
