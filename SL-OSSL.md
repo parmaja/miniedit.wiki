@@ -6,22 +6,24 @@ Also check [issue](https://github.com/Makopo/lslint/issues/102#issuecomment-1089
 
 ### Syntax
 
-miniedit highlight comments differently if it started with // or /* it is normal comments lines, but if you added * after it miniedit considered as documentation lines like //* or /**, it highlight it with documentation color, I use for normal comment more dim color to tell my eyes ignore it, but documentation is more sharp color to read it.
+miniedit highlight comments differently, if it started with // or /* it is normal comments lines, but if you added * after it, miniedit considered as documentation lines like //* or /**, it highlight it with documentation color, I use for normal comment more dim color to tell my eyes ignore it, but documentation is more sharp color to read it.
 
 ### Macros
 
+Use it in documentation comment /**
 ```
     /**
         @localfile: ?defaultpath\MyProject\?basename
+        @revision: 36
         @updated: 2022-02-16
     */
 ```
 
 **localfile**: will save a backup file into defined folder/path, if it same file editing, no extra save happen
 
-**updated**: add the current date
+**updated**: Add the current date, changed every time you save it
 
-**revision**: increment number each time you save it, i need smarter idea, should not every time i save increase the number
+**revision**: increment number each time you save it
 
 You can use variables too in the file name, check [miniedit]
 
