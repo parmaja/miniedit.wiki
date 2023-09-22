@@ -46,11 +46,13 @@ if you have TortoiseGit installed, you can compare your temp file that saved fro
 
 type "llOw" press ctrl+space to complete it to "llOwnerSay"
 
-Also press ctrl+shift+space when cursor over function name, it show in hint the ll function params
+Press shift+space to on keyword (t.g. "touch_start")complete the template of event.
+
+Also press ctrl+shift+space when cursor over function name, it show in hint the ll function params.
 
 ### Help
 
-press F1 when cursor over ll function, it open browser at function description
+press F1 when cursor over ll function, it open browser at function description on secondlife wiki page, if it started by os, it open OSSL wiki page
 
 ### Template
 
