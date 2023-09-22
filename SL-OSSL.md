@@ -14,6 +14,10 @@ miniEdit highlights comments differently, if it started with // or /* it is norm
 
 ### Macros
 
+This will help you to save backup file in default path of projects in local computer, you can edit the script in FS in external file, point it to miniedit, edit your code in miniedit save it, FS will auto detected the changed and take it to save into inworld, keep the file opened until you finish, you will have local copy in project folder.
+
+Also you will have date and time you when you last time saved it.
+
 Use it in documentation comment /**
 
 ```lsl
@@ -30,7 +34,12 @@ Use it in documentation comment /**
 
 **revision**: increment number each time you save it
 
-You can use variables too in the file name started with ?, check [miniedit] , **please** define where "defaultpath" is in tendency of file
+You can use [variables](https://github.com/parmaja/miniedit/wiki/General#variables) too in the file name by starting it with ?, **please** First define where "defaultpath" is in tendency of file.
+
+![FileTendency](https://github.com/parmaja/miniedit/assets/287490/da4a77b3-f674-4f58-b7f1-3ced9dbcf6ea)
+
+if you have TortoiseGit installed, you can compare your temp file that saved from FS with local copy before starting changing on file to not override old version with newly local one, to check if you have old copy in inworld or not.
+
 
 
 ### Auto Complete
