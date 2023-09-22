@@ -41,7 +41,6 @@ You can use [variables](https://github.com/parmaja/miniedit/wiki/General#variabl
 if you have TortoiseGit installed, you can compare your temp file that saved from FS with local copy before starting changing on file to not override old version with newly local one, to check if you have old copy in inworld or not.
 
 
-
 ### Auto Complete
 
 type "llOw" press ctrl+space to complete it to "llOwnerSay"
