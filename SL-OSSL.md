@@ -56,7 +56,7 @@ press F1 when cursor over ll function, it open browser at function description o
 
 ### Template
 
-type "change" press ctrl+space, miniedit will add the whole empty event for you
+type "changed" press "shift+space", miniedit will add the whole empty event for you
 
 ```lsl
     changed(integer change)
